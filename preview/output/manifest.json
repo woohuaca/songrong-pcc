@@ -1,0 +1,50 @@
+{
+  "status": "passed",
+  "case_id": "age9-homework-tv",
+  "visual_system": "songrong-symbiosis-path",
+  "generated_at": "2026-07-13T12:46:44.856Z",
+  "cards": [
+    {
+      "filename": "card-01.png",
+      "width": 1080,
+      "height": 1440
+    },
+    {
+      "filename": "card-02.png",
+      "width": 1080,
+      "height": 1440
+    },
+    {
+      "filename": "card-03.png",
+      "width": 1080,
+      "height": 1440
+    },
+    {
+      "filename": "card-04.png",
+      "width": 1080,
+      "height": 1440
+    },
+    {
+      "filename": "card-05.png",
+      "width": 1080,
+      "height": 1440
+    },
+    {
+      "filename": "card-06.png",
+      "width": 1080,
+      "height": 1440
+    },
+    {
+      "filename": "card-07.png",
+      "width": 1080,
+      "height": 1440
+    }
+  ],
+  "pdf_pages": 4,
+  "layout_issues": [],
+  "missing_text": [],
+  "files": {
+    "print_pdf": "songrong-annexes-a4.pdf",
+    "schedule_xlsx": "songrong-schedule.xlsx"
+  }
+}

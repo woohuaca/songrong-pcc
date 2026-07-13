@@ -1,0 +1,102 @@
+{
+  "087-songrong-skill-launch": [
+    {
+      "filename": "01.png",
+      "width": 1080,
+      "height": 1440,
+      "overflow": false,
+      "outside": false,
+      "missing": false
+    },
+    {
+      "filename": "02.png",
+      "width": 1080,
+      "height": 1440,
+      "overflow": false,
+      "outside": false,
+      "missing": false
+    },
+    {
+      "filename": "03.png",
+      "width": 1080,
+      "height": 1440,
+      "overflow": false,
+      "outside": false,
+      "missing": false
+    },
+    {
+      "filename": "04.png",
+      "width": 1080,
+      "height": 1440,
+      "overflow": false,
+      "outside": false,
+      "missing": false
+    },
+    {
+      "filename": "05.png",
+      "width": 1080,
+      "height": 1440,
+      "overflow": false,
+      "outside": false,
+      "missing": false
+    },
+    {
+      "filename": "06.png",
+      "width": 1080,
+      "height": 1440,
+      "overflow": false,
+      "outside": false,
+      "missing": false
+    },
+    {
+      "filename": "07.png",
+      "width": 1080,
+      "height": 1440,
+      "overflow": false,
+      "outside": false,
+      "missing": false
+    }
+  ],
+  "089-songrong-skill-beta-30": [
+    {
+      "filename": "01.png",
+      "width": 1080,
+      "height": 1440,
+      "overflow": false,
+      "outside": false,
+      "missing": false
+    },
+    {
+      "filename": "02.png",
+      "width": 1080,
+      "height": 1440,
+      "overflow": false,
+      "outside": false,
+      "missing": false
+    },
+    {
+      "filename": "03.png",
+      "width": 1080,
+      "height": 1440,
+      "overflow": false,
+      "outside": false,
+      "missing": false
+    },
+    {
+      "filename": "04.png",
+      "width": 1080,
+      "height": 1440,
+      "overflow": false,
+      "outside": false,
+      "missing": false
+    },
+    {
+      "filename": "05.png",
+      "width": 1080,
+      "height": 1440,
+      "overflow": false,
+      "outside": false,
+      "missing": false
+    }
+  ]
+}

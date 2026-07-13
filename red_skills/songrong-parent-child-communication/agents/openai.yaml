@@ -1,0 +1,4 @@
+interface:
+  display_name: "松茸亲子沟通工具箱"
+  short_description: "为 4-12 岁家庭生成沟通方案、时间表及可打印附件"
+  default_prompt: "请告诉我孩子年龄、当前场景和刚刚发生了什么。"

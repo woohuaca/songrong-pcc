@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>松茸亲子沟通工具箱 · 产物预览</title>
+  <style>
+    :root {
+      --forest: #153D2E;
+      --coral: #F05A3F;
+      --sun: #F4C542;
+      --mist: #DCEBE5;
+      --paper: #FFFDF8;
+      --ink: #18241E;
+      --line: #BFCBC4;
+      font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+      color: var(--ink);
+      background: var(--paper);
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--paper); }
+    header { background: var(--forest); color: #FFFFFF; border-bottom: 12px solid var(--coral); }
+    .head-inner, main { width: min(1180px, calc(100% - 40px)); margin: 0 auto; }
+    .head-inner { padding: 40px 0 34px; }
+    .eyebrow { margin: 0 0 12px; color: var(--sun); font-size: 14px; font-weight: 800; }
+    h1 { margin: 0; font-family: "Noto Serif SC", "Songti SC", serif; font-size: clamp(30px, 5vw, 54px); letter-spacing: 0; }
+    .meta { margin: 14px 0 0; color: var(--mist); font-size: 16px; }
+    main { padding: 36px 0 64px; }
+    .downloads { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 34px; }
+    .downloads a {
+      display: inline-flex; align-items: center; min-height: 42px; padding: 9px 14px;
+      border: 2px solid var(--forest); border-radius: 4px; color: var(--forest);
+      font-weight: 800; text-decoration: none; background: #FFFFFF;
+    }
+    .downloads a:first-child { background: var(--sun); }
+    .downloads a:hover { background: var(--mist); }
+    .gallery { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; }
+    figure { margin: 0; border: 1px solid var(--line); border-radius: 4px; overflow: hidden; background: #FFFFFF; }
+    figure img { display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover; }
+    figcaption { padding: 13px 14px; border-top: 6px solid var(--forest); font-weight: 800; }
+    figure:nth-child(3n + 2) figcaption { border-color: var(--coral); }
+    figure:nth-child(3n) figcaption { border-color: var(--sun); }
+    @media (max-width: 820px) { .gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 520px) { .head-inner, main { width: min(100% - 24px, 1180px); } .gallery { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="head-inner">
+      <p class="eyebrow">松茸共生路径 · 本地验收样例</p>
+      <h1>松茸亲子沟通工具箱</h1>
+      <p class="meta">7 张手机图卡 · 4 页 A4 附表 · 2 张可编辑工作表</p>
+    </div>
+  </header>
+  <main>
+    <nav class="downloads" aria-label="附件">
+      <a href="output/songrong-annexes-a4.pdf">PDF 附表</a>
+      <a href="output/songrong-schedule.xlsx">Excel 时间表</a>
+      <a href="output/manifest.json">QA 清单</a>
+    </nav>
+    <section class="gallery" aria-label="手机图卡预览">
+      <figure><img src="output/card-01.png" alt="封面图卡"><figcaption>01 · 封面</figcaption></figure>
+      <figure><img src="output/card-02.png" alt="先理解图卡"><figcaption>02 · 先理解</figcaption></figure>
+      <figure><img src="output/card-03.png" alt="怎么说图卡"><figcaption>03 · 怎么说</figcaption></figure>
+      <figure><img src="output/card-04.png" alt="三段 SOP 图卡"><figcaption>04 · 三段 SOP</figcaption></figure>
+      <figure><img src="output/card-05.png" alt="真实对话图卡"><figcaption>05 · 真实对话</figcaption></figure>
+      <figure><img src="output/card-06.png" alt="时间安排图卡"><figcaption>06 · 今天怎么排</figcaption></figure>
+      <figure><img src="output/card-07.png" alt="家庭档案图卡"><figcaption>07 · 下次更准</figcaption></figure>
+    </section>
+  </main>
+</body>
+</html>

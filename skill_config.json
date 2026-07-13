@@ -1,0 +1,15 @@
+{
+  "name": "松茸亲子沟通工具箱",
+  "slug": "songrong-parent-child-communication",
+  "version": "v1.0.0-beta",
+  "release_stage": "public_beta_30",
+  "description": "面向家有 4-12 岁孩子的妈妈，根据真实场景生成分龄沟通策略、三段 SOP、家庭时间表和家庭档案卡。",
+  "target_user": "家有 4-12 岁孩子、希望减少吼催并改善家庭执行的妈妈",
+  "age_range": "4-12",
+  "scenarios": ["screen", "learning", "routine", "meals", "outing", "visiting", "responsibility", "repair"],
+  "inputs": ["孩子年龄", "具体场景", "最近发生的事", "每日任务", "时间边界", "家庭帮手", "上一张家庭档案卡"],
+  "outputs": ["mobile_cards", "schedule_xlsx", "a4_annexes", "family_profile"],
+  "memory_mode": "platform_context_plus_user_confirmed_profile_card",
+  "file_fallback": "screenshot_ready_markdown",
+  "visual_style": "songrong_symbiosis_path"
+}
